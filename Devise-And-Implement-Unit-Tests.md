@@ -1,11 +1,8 @@
 #                                            What is Unit Testing ?                
 <a href="http://tinypic.com?ref=dfedye" target="_blank"><img src="http://i67.tinypic.com/dfedye.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
-<table>
-    <td>Unit      Testing:</td>
-    <td>A Software testing method by which individual units of source code, sets of one or more computer program modules together with associated control data, usage procedures, and operating procedures, are tested to determine whether they are fit for use.</td>
-  </tr>
-</table>
+| Unit Testing | A Software testing method by which individual units of source code, sets of one or more computer program modules together with associated control data, usage procedures, and operating procedures, are tested to determine whether they are fit for use. |
+
 
 ### **Advantages Of Unit Testing**
 + Find problems early
@@ -25,4 +22,4 @@
 
 
 
-****REFERENCES:**** <strong>Wikipedia - </strong> https://en.wikipedia.org/wiki/Unit_testing#External_work
+****References:**** <strong>Wikipedia - </strong> https://en.wikipedia.org/wiki/Unit_testing#External_work
